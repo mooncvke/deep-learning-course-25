@@ -1,3 +1,6 @@
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+dataset_ex2
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
